@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>창업·가맹 안내 - 온기 베이커리 (ONGI BAKERY)</title>
+  <title>온기 베이커리 (ONGI BAKERY)</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,135 +11,103 @@
     <div class="container nav-wrap">
       <a class="brand" href="index.html">🍞 ONGI BAKERY</a>
       <ul class="nav-links">
-        <li><a href="index.html#menu">메뉴</a></li>
-        <li><a href="index.html#benefit">할인</a></li>
-        <li><a href="index.html#store">매장 안내</a></li>
-        <li><a href="franchise.html" class="active-link">창업·가맹점 안내</a></li>
-        <li><a href="#franchise-apply">가맹 상담 신청</a></li>
+        <li><a href="#menu">메뉴</a></li>
+        <li><a href="#benefit">할인</a></li>
+        <li><a href="#store">매장 안내</a></li>
+        <li><a href="franchise.html">창업·가맹점 안내</a></li>
+        <li><a href="#inquiry">고객문의</a></li>
       </ul>
       <div class="actions">
-        <a href="index.html" class="btn btn-dark">← 메인으로</a>
+        <button id="login-btn" class="btn btn-line" type="button">로그인</button>
+        <button id="cart-btn" class="btn btn-dark" type="button">장바구니 (<span id="cart-count">0</span>)</button>
       </div>
     </div>
   </header>
 
-  <section class="hero" style="padding:68px 0;">
+  <section id="top" class="hero">
     <div class="container">
-      <span class="badge">FRANCHISE &amp; STARTUP</span>
-      <h1>온기 베이커리 창업·가맹 안내</h1>
-      <p>본사 콜드체인 냉동생지 공급과 2주 집중 제빵 아카데미로 초보 창업자도 안정적으로 운영할 수 있습니다.</p>
+      <span class="badge">오늘 아침 갓 구운 빵</span>
+      <h1>버터의 풍미와 천연 발효종의 깊은 맛</h1>
+      <p>당일 생산·당일 판매 베이커리</p>
       <div class="hero-btns">
-        <a href="#franchise-apply" class="btn btn-gold">가맹 상담 신청하기</a>
-        <a href="index.html" class="btn btn-line">메인 사이트로 돌아가기</a>
+        <a href="#menu" class="btn btn-gold">메뉴 보기</a>
+        <a href="franchise.html" class="btn btn-line">창업·가맹 안내 페이지 →</a>
       </div>
     </div>
   </section>
 
   <main class="container">
-    <section>
+    <section id="menu">
       <div class="sec-head">
         <div>
-          <h2>온기 베이커리 가맹 경쟁력</h2>
-          <p class="sub-note">제빵 경력이 없어도 당일 구운 프리미엄 베이커리를 매일 선보일 수 있습니다.</p>
+          <h2>시그니처 메뉴 (10종)</h2>
+          <p id="member-note" class="sub-note">로그인 시 전 품목 10% 회원 할인 적용</p>
+        </div>
+        <div class="filters">
+          <button class="filter-btn active" data-cat="all">전체</button>
+          <button class="filter-btn" data-cat="bread">식사·발효빵</button>
+          <button class="filter-btn" data-cat="pastry">페이스트리</button>
+          <button class="filter-btn" data-cat="dessert">디저트·케이크</button>
         </div>
       </div>
+      <div id="product-grid" class="grid"></div>
+    </section>
+
+    <section id="benefit">
+      <div class="sec-head"><h2>멤버십 & 제휴 할인</h2></div>
       <div class="grid">
-        <div class="info-box">
-          <h3>1. 콜드체인 생지 공급</h3>
-          <p>본사 센트럴 키친에서 반죽·1차 발효된 냉동생지를 주 3~6회 매장 직배송합니다.</p>
-        </div>
-        <div class="info-box">
-          <h3>2. 2주 집중 제빵 교육</h3>
-          <p>해동·성형·2차 발효·오븐 소성부터 POS·위생 관리까지 1:1 실습 교육을 제공합니다.</p>
-        </div>
-        <div class="info-box">
-          <h3>3. 15평 소형 매장 최적화</h3>
-          <p>테이크아웃·예약 픽업 중심 동선 설계로 인건비 부담을 낮춘 고효율 운영 모델입니다.</p>
-        </div>
-        <div class="info-box">
-          <h3>4. 상권 분석 및 오픈 지원</h3>
-          <p>입점 전 유동인구·배후 세대 분석과 오픈 초기 슈퍼바이저 현장 지원을 제공합니다.</p>
-        </div>
+        <div class="info-box"><h3>온기 회원</h3><p>로그인 시 전 품목 10% 할인</p></div>
+        <div class="info-box"><h3>KT 멤버십</h3><p>VIP 15% / 일반 10% (최대 5,000원)</p></div>
+        <div class="info-box"><h3>SKT T멤버십</h3><p>VIP/Gold 15% / Silver 10%</p></div>
+        <div class="info-box"><h3>이브닝 해피아워</h3><p>저녁 8시 이후 잔여 제품 30% 할인</p></div>
       </div>
     </section>
 
-    <section>
+    <section id="store">
       <div class="sec-head">
-        <h2>가맹 개설 6단계 절차</h2>
+        <h2>직영점 & 가맹점 안내</h2>
+        <div class="filters">
+          <button class="filter-btn store-tab active" data-region="all">전체 (4)</button>
+          <button class="filter-btn store-tab" data-region="main">직영</button>
+          <button class="filter-btn store-tab" data-region="franchise">가맹</button>
+        </div>
       </div>
-      <div class="step-grid">
-        <div class="step-card"><span class="badge">STEP 01</span><h3>가맹 상담 및 안내</h3><p>희망 창업 지역, 예상 자금, 운영 형태를 상담합니다.</p></div>
-        <div class="step-card"><span class="badge">STEP 02</span><h3>상권 분석·점포 선정</h3><p>전문 상권 분석팀이 입지 타당성과 예상 매출을 검토합니다.</p></div>
-        <div class="step-card"><span class="badge">STEP 03</span><h3>가맹 계약 체결</h3><p>정보공개서 제공 및 숙고 기간 이후 가맹 계약을 진행합니다.</p></div>
-        <div class="step-card"><span class="badge">STEP 04</span><h3>인테리어·설비 시공</h3><p>표준 매뉴얼에 맞춘 내·외부 시공 및 데크오븐·발효기를 설치합니다.</p></div>
-        <div class="step-card"><span class="badge">STEP 05</span><h3>2주 제빵·운영 교육</h3><p>본사 아카데미에서 제품 제조 및 매장 운영 실습을 이수합니다.</p></div>
-        <div class="step-card"><span class="badge">STEP 06</span><h3>가오픈 및 그랜드 오픈</h3><p>오픈 프로모션과 함께 본사 슈퍼바이저가 현장 운영을 지원합니다.</p></div>
-      </div>
-    </section>
+      <div id="store-grid" class="grid"></div>
 
-    <section>
-      <div class="sec-head">
+      <div class="franchise-banner">
         <div>
-          <h2>예상 창업 비용 안내 (15평 기준)</h2>
-          <p class="sub-note">점포 임대보증금, 권리금, 철거 및 별도 공사는 현장 조건에 따라 달라질 수 있습니다.</p>
+          <h3>온기 베이커리 창업·가맹 개설을 준비 중이신가요?</h3>
+          <p style="font-size:0.9rem; color:var(--muted); margin-top:4px;">가맹 개설 6단계 절차, 15평 기준 예상 창업 비용표, 가맹 전용 상담 신청은 전용 페이지에서 확인하실 수 있습니다.</p>
         </div>
+        <a href="franchise.html" class="btn btn-gold">가맹점 개설 안내 자세히 보기 →</a>
       </div>
-      <table>
-        <thead>
-          <tr><th>구분</th><th>상세 내용</th><th>금액 (VAT 별도)</th><th>비고</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>가맹비</td><td>브랜드 사용권 및 영업 노하우 제공</td><td>500만 원</td><td>선착순 10호점 한시 면제</td></tr>
-          <tr><td>교육비</td><td>본사 아카데미 2주 실습 교육 (2인 기준)</td><td>300만 원</td><td>레시피·운영 매뉴얼 포함</td></tr>
-          <tr><td>인테리어</td><td>내·외부 목공, 조명, 타일, 기본 사인물</td><td>2,700만 원</td><td>15평 기준 (평당 180만 원)</td></tr>
-          <tr><td>제빵·매장 설비</td><td>데크오븐, 발효기, 냉장쇼케이스, POS</td><td>2,500만 원</td><td>초도 물품 및 집기 일부 포함</td></tr>
-          <tr><td><strong>합계</strong></td><td><strong>예상 총 개설 비용</strong></td><td><strong>6,000만 원</strong></td><td>가맹비 면제 적용 시 5,500만 원</td></tr>
-        </tbody>
-      </table>
     </section>
 
-    <section id="franchise-apply">
-      <div class="sec-head">
-        <div>
-          <h2>가맹 개설 상담 신청</h2>
-          <p class="sub-note">신청서를 남겨주시면 담당 가맹 개발팀에서 영업일 기준 24시간 내 연락드립니다.</p>
-        </div>
-      </div>
+    <section id="inquiry">
+      <div class="sec-head"><h2>고객문의 & 예약 상담</h2></div>
       <div class="inq-wrap">
-        <form id="franchise-form" class="info-box">
+        <form id="inq-form" class="info-box">
           <div class="field">
-            <label for="f-name">신청자 성함</label>
-            <input id="f-name" type="text" placeholder="예: 홍길동" required />
-          </div>
-          <div class="field">
-            <label for="f-phone">연락처</label>
-            <input id="f-phone" type="text" placeholder="예: 010-xxxx-xxxx" required />
-          </div>
-          <div class="field">
-            <label for="f-region">희망 창업 지역</label>
-            <input id="f-region" type="text" placeholder="예: 경북 안동시 / 서울 성동구" required />
-          </div>
-          <div class="field">
-            <label for="f-budget">예상 투자 가능 금액</label>
-            <select id="f-budget">
-              <option value="5천만 원 ~ 7천만 원">5천만 원 ~ 7천만 원</option>
-              <option value="7천만 원 ~ 1억 원">7천만 원 ~ 1억 원</option>
-              <option value="1억 원 이상">1억 원 이상</option>
+            <label for="inq-type">유형</label>
+            <select id="inq-type">
+              <option value="단체 주문">단체 주문</option>
+              <option value="케이크 예약">케이크 예약</option>
+              <option value="매장 이용 문의">매장 이용 문의</option>
             </select>
           </div>
           <div class="field">
-            <label for="f-memo">추가 문의 사항</label>
-            <textarea id="f-memo" rows="3" placeholder="점포 보유 여부나 궁금하신 점을 적어주세요."></textarea>
+            <label for="inq-name">성함</label>
+            <input id="inq-name" type="text" placeholder="홍길동" required />
           </div>
-          <button class="btn btn-gold" type="submit">가맹 상담 신청 접수</button>
+          <div class="field">
+            <label for="inq-content">내용</label>
+            <textarea id="inq-content" rows="3" placeholder="문의 내용을 입력하세요" required></textarea>
+          </div>
+          <button class="btn btn-gold" type="submit">문의 접수</button>
         </form>
-
         <div class="info-box">
-          <h3 style="margin-bottom:10px;">가맹 상담 직통 안내</h3>
-          <p style="margin-bottom:8px;">📞 <strong>가맹 문의 전화:</strong> xxx-xxxx-xxxx (평일 09:00 ~ 18:00)</p>
-          <p style="margin-bottom:16px;">📍 <strong>본사 아카데미:</strong> 경상북도 안동시 경동로 1375</p>
-          <h3 style="margin-bottom:10px;">최근 접수된 가맹 상담</h3>
-          <ul id="franchise-inq-list" class="inq-list"></ul>
+          <h3 style="margin-bottom:10px;">최근 문의</h3>
+          <ul id="inq-list" class="inq-list"></ul>
         </div>
       </div>
     </section>
@@ -147,44 +115,57 @@
 
   <footer>
     <div class="container">
-      <strong>온기 베이커리 (ONGI BAKERY) 가맹본부</strong>
-      <p>경상북도 안동시 경동로 1375 | 사업자번호: xxx-xx-xxxxx | 가맹문의: xxx-xxxx-xxxx</p>
+      <strong>온기 베이커리 (ONGI BAKERY)</strong>
+      <p>경상북도 안동시 경동로 1375 | 사업자번호: xxx-xx-xxxxx | 문의: xxx-xxxx-xxxx</p>
     </div>
   </footer>
 
-  <script>
-    const FRANCHISE_INQS = [
-      { name: '박*훈', region: '대구 수성구', budget: '7천만 원 ~ 1억 원', memo: '역세권 15평 상가 입점 상담 희망합니다.' },
-      { name: '정*아', region: '경북 구미시', budget: '5천만 원 ~ 7천만 원', memo: '제빵 초보인데 교육 일정이 궁금합니다.' }
-    ];
+  <div id="login-modal" class="modal">
+    <div class="modal-card">
+      <h3 style="margin-bottom:10px;">회원 로그인</h3>
+      <form id="login-form">
+        <div class="field">
+          <label for="uid">아이디</label>
+          <input id="uid" type="text" required />
+        </div>
+        <div class="field">
+          <label for="upw">비밀번호</label>
+          <input id="upw" type="password" required />
+        </div>
+        <div style="display:flex; gap:8px; justify-content:flex-end;">
+          <button id="login-cancel" class="btn btn-line" type="button">닫기</button>
+          <button class="btn btn-gold" type="submit">로그인</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
-    function renderFranchiseInqs() {
-      const list = document.getElementById('franchise-inq-list');
-      list.innerHTML = FRANCHISE_INQS.map(item => `
-        <li class="inq-item">
-          <strong>[${item.region}] ${item.name} (${item.budget})</strong>
-          <p>${item.memo || '가맹 개설 상담 신청'}</p>
-        </li>
-      `).join('');
-    }
+  <aside id="cart-drawer" class="drawer">
+    <div class="drawer-head">
+      <strong>장바구니</strong>
+      <button id="cart-close" class="btn btn-line" type="button">✕</button>
+    </div>
+    <ul id="cart-items" class="drawer-body"></ul>
+    <div class="drawer-foot">
+      <div class="field">
+        <label for="disc-sel">할인 선택</label>
+        <select id="disc-sel">
+          <option value="0">할인 없음 (0%)</option>
+          <option value="0.10">회원/일반 할인 (10%)</option>
+          <option value="0.15">KT VIP 할인 (15%)</option>
+          <option value="0.30">해피아워 (30%)</option>
+        </select>
+      </div>
+      <p style="display:flex; justify-content:space-between; font-size:0.9rem;">
+        <span>합계</span><span id="sub-val">0원</span>
+      </p>
+      <p style="display:flex; justify-content:space-between; font-weight:800; margin:6px 0 12px;">
+        <span>결제예정</span><span id="fin-val">0원</span>
+      </p>
+      <button id="order-btn" class="btn btn-gold" style="width:100%;" type="button">예약 주문하기</button>
+    </div>
+  </aside>
 
-    document.addEventListener('DOMContentLoaded', () => {
-      renderFranchiseInqs();
-      document.getElementById('franchise-form').addEventListener('submit', e => {
-        e.preventDefault();
-        const rawName = document.getElementById('f-name').value.trim();
-        const masked = rawName.length >= 2 ? rawName[0] + '*' + rawName.slice(2) : rawName;
-        FRANCHISE_INQS.unshift({
-          name: masked,
-          region: document.getElementById('f-region').value.trim(),
-          budget: document.getElementById('f-budget').value,
-          memo: document.getElementById('f-memo').value.trim()
-        });
-        renderFranchiseInqs();
-        e.target.reset();
-        alert('가맹 상담 신청이 접수되었습니다. 담당 팀에서 곧 연락드리겠습니다.');
-      });
-    });
-  </script>
+  <script src="main.js"></script>
 </body>
 </html>
